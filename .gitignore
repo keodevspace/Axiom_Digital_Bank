@@ -1,0 +1,80 @@
+# Git ignore for Visual Studio / .NET projects
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+bin/
+obj/
+**/bin/
+**/obj/
+out/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+
+# Rider and ReSharper
+_ReSharper*/
+*.DotSettings.user
+*.DotSettings
+
+# User-specific files
+*.rsuser
+
+# ASP.NET/Persistent secrets
+secrets.json
+secrets.*.json
+appsettings.Local.json
+appsettings.*.Local.json
+appsettings.*.Development.json
+appsettings.*.Production.json
+appsettings.*.Staging.json
+
+# Certificates and sensitive keys
+*.pfx
+*.key
+*.pem
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# Coverage and test results
+coverage*/
+TestResults/
+*.coverage
+*.coveragexml
+
+# Docker
+docker-compose.override.yml
+**/docker-compose.override.yml
+
+# Node
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Local development
+.env
+.env.local
+
+# Default for JetBrains
+*.iml
