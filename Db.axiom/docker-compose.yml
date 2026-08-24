@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: axiom-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: Dbaxiom
+
+    ports:
+      - "5490:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./Scripts/Scripts.sql:/docker-entrypoint-initdb.d/Scripts.sql
+
+volumes:
+  postgres_data:
